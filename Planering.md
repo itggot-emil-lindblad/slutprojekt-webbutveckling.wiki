@@ -23,17 +23,11 @@ Om du under projektets gång reviderar planeringen, använd överstrykningsfunkt
 
 ### 2. Skisser
 
-Följande krävs:
+![](misc/IMG_20180427_121913.jpg)
 
-* Skisser för samtliga sidtyper
-* De olika sidtyperna uppvisar olika layouter.
-* Skisserna visar gridsystem (och eventuella "komponenter" som finns inne i gridsystemet (exempelvis en header som täcker flera columns, men i sig består av en logo och en menyknapp)).
-* Skisser visar både mobil- och desktoputseende för åtminstone en av sidtyperna.
-* Mobil och desktopskisserna uppvisar större layoutskillnader (t.ex olika grid- och navigationssystem)
+![](misc/IMG_20180427_122203.jpg)
 
 ### 3. Domskript 
-
-Följande krävs:
 
 * Ett javascript kommer användas för att togglea class på ett element för att kunna göra en hamburgarmeny som visas och döljs.
 
