@@ -1,3 +1,14 @@
+# 2018-04-27
+
+## Vad har jag gjort idag?
+Fått min planering godkänd, Gjort grundkod med header och börjat på hamburgarmeny.
+
+## Vad har du lärt dig/vad var svårt?
+Använde samma metod för att göra menyn men detta funkade inte.
+
+## Vad ska jag göra nästa gång?
+Felsöka hamburgarmenyn, lägga till mer det som saknas på startsidan.
+
 # 2018-04-20
 
 ## Vad har jag gjort idag?
