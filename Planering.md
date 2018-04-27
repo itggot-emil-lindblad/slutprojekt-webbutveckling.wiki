@@ -35,7 +35,5 @@ Om du under projektets gång reviderar planeringen, använd överstrykningsfunkt
 
 ### 4. Bildbehandling
 
-Följande krävs: 
-
-* En beskrivning av hur man på sidan kommer redigera fotografiska bilder för att uppnå önskad betygsnivå.
+* Kommer att använda lagermask för att sammanfoga två bilder för att skapa en bild för startsidan.
 
