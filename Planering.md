@@ -23,9 +23,9 @@ Om du under projektets gång reviderar planeringen, använd överstrykningsfunkt
 
 ### 2. Skisser
 
-![](misc/IMG_20180427_121913.jpg)
+![](https://github.com/itggot-emil-lindblad/slutprojekt-webbutveckling/blob/master/Slutprojekt/misc/IMG_20180427_121913.jpg)
 
-![](misc/IMG_20180427_122203.jpg)
+![](https://github.com/itggot-emil-lindblad/slutprojekt-webbutveckling/blob/master/Slutprojekt/misc/IMG_20180427_122203.jpg)
 
 ### 3. Domskript 
 
