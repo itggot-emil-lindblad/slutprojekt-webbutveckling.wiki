@@ -1,3 +1,14 @@
+# 2018-05-13
+## Vad har jag gjort idag?
+* Fixat med stasis, layouter och "dotter sidor".
+* Påbörjat med en delsida som ska innehålla info.
+
+## Vad har du lärt dig/vad var svårt?
+* Svårt att få den layout jag vill ha på flikarna.
+
+## Vad ska jag göra nästa gång?
+* Få klart infofilkarna och lägga in innehåll i dessa.
+
 # 2018-05-08
 
 ## Vad har jag gjort idag?
