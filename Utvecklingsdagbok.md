@@ -12,14 +12,14 @@
 # 2018-05-08
 
 ## Vad har jag gjort idag?
-Påbörjat hur nyhetsflödet ska se ut
+* Påbörjat hur nyhetsflödet ska se ut
 
 ## Vad har du lärt dig/vad var svårt?
-Får inte mitt "article" element att få rätt höjd. Har något att göra med att child elementen
+* Får inte mitt "article" element att få rätt höjd. Har något att göra med att child elementen
 är av float typen?
 
 ## Vad ska jag göra nästa gång?
-Fixa problemet med höjden samt påbörja en delsida.
+* Fixa problemet med höjden samt påbörja en delsida.
 
 # 2018-05-04
 
