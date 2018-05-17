@@ -1,3 +1,14 @@
+# 2018-05-17
+
+## Vad har jag gjort idag?
+* Gjort klart navigationsfilkarna och börjat lägga in innehåll på varje delsida.
+
+## Vad har du lärt dig/vad var svårt?
+* Lärt mig lite mer javascript. Svårt med syntax.
+
+## Vad ska jag göra nästa gång?
+* Fortsätta med flikarna, lägga in innehåll i dessa.
+
 # 2018-05-13
 ## Vad har jag gjort idag?
 * Fixat med stasis, layouter och "dotter sidor".
