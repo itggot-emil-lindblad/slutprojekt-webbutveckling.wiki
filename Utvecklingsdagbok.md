@@ -1,3 +1,14 @@
+# 2018-05-18
+
+## Vad har jag gjort idag?
+* Gjort klart newsfeed och footer på huvudsidan.
+
+## Vad har du lärt dig/vad var svårt?
+* Att jobba så effektivt som möjligt
+
+## Vad ska jag göra nästa gång?
+* Jobba med navgationsflikarna, lägga in innehåll.
+
 # 2018-05-17
 
 ## Vad har jag gjort idag?
