@@ -1,3 +1,18 @@
+# 2018-05-21
+
+## Vad har jag gjort idag?
+* Fixat hamburgarmeny
+* Infogat profilsida
+* Infogat spritesheet i footer
+* Påbörjat desktop versionen
+
+## Vad har du lärt dig/vad var svårt?
+* Har insett att det kommer bli tight med tid
+* Det kommer lbi jobbigt att göra en desktop version
+
+## Vad ska jag göra nästa gång?
+* Fortsätta med desktop versionen
+
 # 2018-05-18
 
 ## Vad har jag gjort idag?
