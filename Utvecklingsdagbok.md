@@ -1,3 +1,14 @@
+# 2018-05-22
+
+## Vad har jag gjort idag?
+* Påbörjat desktop verisonen
+
+## Vad har du lärt dig/vad var svårt?
+* Att desktop verisonen är jobbig att göra
+
+## Vad ska jag göra nästa gång?
+* Fortsätta med desktop versionen
+
 # 2018-05-21
 
 ## Vad har jag gjort idag?
@@ -8,7 +19,7 @@
 
 ## Vad har du lärt dig/vad var svårt?
 * Har insett att det kommer bli tight med tid
-* Det kommer lbi jobbigt att göra en desktop version
+* Det kommer bli jobbigt att göra en desktop version
 
 ## Vad ska jag göra nästa gång?
 * Fortsätta med desktop versionen
