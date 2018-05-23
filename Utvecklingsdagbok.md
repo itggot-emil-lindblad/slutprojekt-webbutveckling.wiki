@@ -1,10 +1,25 @@
+# 2018-05-23
+
+## Vad har jag gjort idag?
+* Fortsatt med att konvertera till desktop.
+* Gjort innehåll till "Tider" fliken.
+* Lagt till en bakgrundsbild till info delsidan.
+* Lagt till en favicon :).
+
+## Vad har du lärt dig/vad var svårt?
+* Att man inte kan ha en unik regel för ett element utanför media query
+måste ha samma regel fast annat värde för att det ska funka.
+
+## Vad ska jag göra nästa gång?
+* Fortsätta med att göra desktop samt göra klart kontakt sidan.
+
 # 2018-05-22
 
 ## Vad har jag gjort idag?
-* Påbörjat desktop verisonen
+* Påbörjat desktop versionen
 
 ## Vad har du lärt dig/vad var svårt?
-* Att desktop verisonen är jobbig att göra
+* Att desktop versionen är jobbig att göra
 
 ## Vad ska jag göra nästa gång?
 * Fortsätta med desktop versionen
