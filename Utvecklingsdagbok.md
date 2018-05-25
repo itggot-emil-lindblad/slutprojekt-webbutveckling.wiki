@@ -1,3 +1,15 @@
+# 2018-05-25
+
+## Vad har jag gjort idag?
+* Gjort om huvudbilden samt gjort en mobil version.
+* Gjort minify.
+
+## Vad har du lärt dig/vad var svårt?
+* Lärt mig mer om justeringslager i photoshop.
+
+## Vad ska jag göra nästa gång?
+* Klar!
+
 # 2018-05-23
 
 ## Vad har jag gjort idag?
