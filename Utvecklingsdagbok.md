@@ -10,6 +10,19 @@
 ## Vad ska jag göra nästa gång?
 * Klar!
 
+# 2018-05-25
+
+## Vad har jag gjort idag?
+* Gjort en sida med kontaktinfo
+* Fortsatt med att fixa för desktop versionen.
+* Gjort en cover bild
+
+## Vad har du lärt dig/vad var svårt?
+-
+
+## Vad ska jag göra nästa gång?
+* Fixa det sista inför inlämning
+
 # 2018-05-23
 
 ## Vad har jag gjort idag?
