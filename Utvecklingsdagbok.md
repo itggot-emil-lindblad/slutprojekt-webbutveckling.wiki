@@ -10,7 +10,7 @@
 ## Vad ska jag göra nästa gång?
 * Klar!
 
-# 2018-05-25
+# 2018-05-24
 
 ## Vad har jag gjort idag?
 * Gjort en sida med kontaktinfo
